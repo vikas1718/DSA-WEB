@@ -1,33 +1,50 @@
 # DSA Hub
 
+<p align="center">
+  <img src="public/dsa-favicon.svg" alt="DSA Hub Logo" width="120" height="120">
+</p>
+
 ## About
-DSA Hub is a modern web application designed to help computer science students and professionals master data structures and algorithms through interactive visualizations, coding exercises, and practice problems.
+DSA Hub is a modern web application designed to help computer science students and professionals master data structures and algorithms through interactive visualizations, coding exercises, and practice problems. Built with React and TypeScript, this platform provides an engaging way to learn complex algorithmic concepts.
 
 ## Key Features
-- **Algorithm Visualizations** - See sorting, pathfinding and tree algorithms in action
-- **Code Playground** - Write and test code with real-time execution
-- **Practice Problems** - Solve curated DSA challenges with automated testing
-- **User Profiles** - Track your progress and achievements
-- **Authentication** - Secure account management with email integration
+- **Algorithm Visualizations** - See sorting, pathfinding, and tree algorithms in action with step-by-step visual explanations
+- **Code Playground** - Write and test code with real-time execution and feedback
+- **Practice Problems** - Solve curated DSA challenges with automated testing and detailed solutions
+- **User Profiles** - Track your progress, achievements, and learning journey
+- **Authentication** - Secure account management with email integration and social login options
 
 ## Tech Stack
-- Frontend: React 18, TypeScript, Tailwind CSS
-- UI Components: shadcn/ui (Radix UI)
-- State Management: React Context API
-- Backend: Supabase (PostgreSQL)
-- Authentication: Supabase Auth
-- Deployment: Vercel
 
-## Development
+### Frontend
+- **Framework**: React 18 with TypeScript
+- **Styling**: Tailwind CSS
+- **UI Components**: shadcn/ui (built on Radix UI)
+- **Code Editor**: Monaco Editor
+- **State Management**: React Context API
+- **Routing**: React Router v6
+- **Charts & Visualizations**: Recharts
+
+### Backend
+- **Database**: Supabase (PostgreSQL)
+- **Authentication**: Supabase Auth
+- **API**: Supabase REST and Realtime APIs
+
+### Development & Deployment
+- **Build Tool**: Vite
+- **Deployment**: Vercel
+
+## Getting Started
 
 ### Prerequisites
 - Node.js (v18 or higher)
 - npm or yarn
+- Git
 
 ### Setup
 1. Clone the repository
    ```bash
-   git clone https://github.com/your-username/dsa-hub.git
+   git clone https://github.com/ksparth12/dsa-hub.git
    cd dsa-hub
    ```
 
@@ -49,6 +66,24 @@ DSA Hub is a modern web application designed to help computer science students a
    yarn dev
    ```
 
+5. Open your browser and navigate to `http://localhost:8080` (or the port shown in your terminal)
+
+## Project Structure
+
+```
+/src
+  /components        # Reusable UI components
+    /ui              # shadcn UI components
+    /visualizers     # Algorithm visualization components
+  /contexts          # React context providers
+  /hooks             # Custom React hooks
+  /integrations      # Third-party service integrations
+  /lib               # Utility functions and helpers
+  /pages             # Application pages/routes
+  /db                # Database scripts and helpers
+/public              # Static assets
+```
+
 ## Deployment
 
 ### GitHub
@@ -58,7 +93,7 @@ DSA Hub is a modern web application designed to help computer science students a
    git add .
    git commit -m "Initial commit"
    git branch -M main
-   git remote add origin https://github.com/your-username/dsa-hub.git
+   git remote add origin https://github.com/ksparth12/dsa-hub.git
    git push -u origin main
    ```
 
@@ -72,50 +107,6 @@ DSA Hub is a modern web application designed to help computer science students a
 4. Add environment variables from your `.env.local` file
 5. Deploy
 
-### Prerequisites
-- Node.js 18+
-- npm or yarn
-- Git
-
-### Setup
-```bash
-# Clone the repository
-git clone <your-repo-url>
-
-# Install dependencies
-npm install
-
-# Start development server
-npm run dev
-```
-
-### Project Structure
-```
-/
-├── public/              # Static assets
-├── src/
-│   ├── components/      # Reusable UI components
-│   ├── contexts/        # React context providers
-│   ├── db/              # Database setup files
-│   ├── integrations/    # External service integrations
-│   ├── pages/           # Main application pages
-│   ├── utils/           # Utility functions
-│   ├── App.tsx          # Main application component
-│   └── main.tsx         # Application entry point
-└── package.json         # Dependencies and scripts
-```
-
-## Deployment
-The application can be deployed to any static hosting service (Vercel, Netlify, GitHub Pages, etc.)
-
-```bash
-# Build for production
-npm run build
-
-# Preview production build locally
-npm run preview
-```
-
 ## Future Enhancements
 - Implement more algorithm visualizations
 - Add interactive tutorials for common DSA concepts
@@ -123,11 +114,31 @@ npm run preview
 - Add a competition/challenge system with leaderboards
 - Develop a mobile app version
 
-## Performance Considerations
-- Use code splitting for large components
-- Optimize database queries using pagination and selective fields
-- Add caching for frequently accessed data
-- Implement error boundaries for better user experience
+## Performance Optimization
+- Code splitting for large components to reduce initial load time
+- Memoization of expensive calculations and renders
+- Lazy loading of visualizations and code editor
+- Database query optimization with pagination and selective fields
+- Client-side caching for frequently accessed data
+- Error boundaries for better fault tolerance and user experience
+
+## Contributing
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add some amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
 
 ## Contact
-For questions or contributions, please reach out through the contact form in the application.
+
+Sparth Kumar - Developer and Maintainer
+- Email: [ksparth12@gmail.com](mailto:ksparth12@gmail.com)
+- GitHub: [@ksparth12](https://github.com/ksparth12)
+- LinkedIn: [ksparth128](https://linkedin.com/in/ksparth128)
+
+Project Link: [https://github.com/ksparth12/dsa-hub](https://github.com/ksparth12/dsa-hub)
+
+## License
+This project is licensed under the MIT License.
