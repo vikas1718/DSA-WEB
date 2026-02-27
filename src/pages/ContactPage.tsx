@@ -181,8 +181,8 @@ const ContactPage = () => {
                     </div>
                     <div>
                       <p className="text-sm font-medium">Email</p>
-                      <a href="mailto:Ksparth12@gmail.com" className="text-dsa-purple hover:underline">
-                        Ksparth12@gmail.com
+                      <a href="mailto:vikaspapti033@gmail.com" className="text-dsa-purple hover:underline">
+                        vikaspapti033@gmail.com
                       </a>
                     </div>
                   </div>
@@ -193,8 +193,9 @@ const ContactPage = () => {
                     </div>
                     <div>
                       <p className="text-sm font-medium">LinkedIn</p>
-                      <a href="https://linkedin.com/in/ksparth128" target="_blank" rel="noopener noreferrer" className="text-dsa-purple hover:underline">
-                        ksparth128
+                      <a href="https://linkedin.com/in/vikas-s-p/" target="_blank" rel="noopener noreferrer" className="text-dsa-purple hover:underline">
+                        
+                        vikas-s-p
                       </a>
                     </div>
                   </div>
@@ -205,8 +206,8 @@ const ContactPage = () => {
                     </div>
                     <div>
                       <p className="text-sm font-medium">GitHub</p>
-                      <a href="https://github.com/ksparth12" target="_blank" rel="noopener noreferrer" className="text-dsa-purple hover:underline">
-                        ksparth12
+                      <a href="https://github.com/vikas1718" target="_blank" rel="noopener noreferrer" className="text-dsa-purple hover:underline">
+                        vikas1718
                       </a>
                     </div>
                   </div>
@@ -222,12 +223,12 @@ const ContactPage = () => {
                 </p>
                 <div className="flex gap-3 mt-4">
                   <Button variant="outline" className="flex-1" asChild>
-                    <a href="https://github.com/ksparth12" target="_blank" rel="noopener noreferrer">
+                    <a href="https://github.com/vikas1718" target="_blank" rel="noopener noreferrer">
                       <Github className="mr-2 h-4 w-4" /> GitHub
                     </a>
                   </Button>
                   <Button variant="outline" className="flex-1" asChild>
-                    <a href="https://linkedin.com/in/ksparth128" target="_blank" rel="noopener noreferrer">
+                    <a href="https://linkedin.com/in/vikas-s-p/" target="_blank" rel="noopener noreferrer">
                       <Linkedin className="mr-2 h-4 w-4" /> LinkedIn
                     </a>
                   </Button>

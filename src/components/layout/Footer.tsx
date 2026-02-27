@@ -17,7 +17,7 @@ const Footer = () => {
             </p>
             <div className="flex mt-6 space-x-4">
               <a 
-                href="https://github.com/ksparth12" 
+                href="https://github.com/vikas1718/" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="text-muted-foreground hover:text-foreground transition-colors"
@@ -26,7 +26,7 @@ const Footer = () => {
                 <span className="sr-only">GitHub</span>
               </a>
               <a 
-                href="https://linkedin.com/in/ksparth128" 
+                href="https://www.linkedin.com/in/vikas-s-p/" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="text-muted-foreground hover:text-foreground transition-colors"
@@ -35,7 +35,7 @@ const Footer = () => {
                 <span className="sr-only">LinkedIn</span>
               </a>
               <a 
-                href="mailto:Ksparth12@gmail.com" 
+                href="mailto:vikaspapti033@gmail.com" 
                 className="text-muted-foreground hover:text-foreground transition-colors"
               >
                 <Mail className="h-5 w-5" />
@@ -101,7 +101,7 @@ const Footer = () => {
         <div className="border-t border-border mt-8 pt-6 flex flex-col md:flex-row justify-between items-center">
           <p className="text-muted-foreground text-sm">&copy; {new Date().getFullYear()} DSA Hub. All rights reserved.</p>
           <div className="flex items-center space-x-4 mt-4 md:mt-0">
-            <span className="text-sm text-muted-foreground">Created by <a href="https://github.com/ksparth12" className="text-dsa-purple hover:underline">Parth Sharma</a></span>
+            <span className="text-sm text-muted-foreground">Created by <a href="https://github.com/vikas1718" className="text-dsa-purple hover:underline">Vikas</a></span>
           </div>
         </div>
       </div>

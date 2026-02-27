@@ -11,6 +11,7 @@ import ProblemsPage from "./pages/ProblemsPage";
 import AboutPage from "./pages/AboutPage";
 import ContactPage from "./pages/ContactPage";
 import AuthPage from "./pages/AuthPage";
+import TestAuthPage from "./pages/TestAuthPage";
 import MessagesPage from "./pages/MessagesPage";
 import ProfilePage from "./pages/ProfilePage";
 import NotFound from "./pages/NotFound";
@@ -122,6 +123,7 @@ const AnimatedRoutes = () => {
       <Route path="/about" element={<Layout><AnimationWrapper><AboutPage /></AnimationWrapper></Layout>} />
       <Route path="/contact" element={<Layout><AnimationWrapper><ContactPage /></AnimationWrapper></Layout>} />
       <Route path="/auth" element={<AnimationWrapper><AuthPage /></AnimationWrapper>} />
+      <Route path="/test-auth" element={<Layout><AnimationWrapper><TestAuthPage /></AnimationWrapper></Layout>} />
       <Route path="/messages" element={<Layout><AnimationWrapper><MessagesPage /></AnimationWrapper></Layout>} />
       <Route path="/profile" element={<Layout><AnimationWrapper><ProfilePage /></AnimationWrapper></Layout>} />
       {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}

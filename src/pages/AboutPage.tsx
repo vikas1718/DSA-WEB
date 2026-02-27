@@ -1,4 +1,3 @@
-
 import React from 'react';
 
 const AboutPage = () => {
@@ -9,49 +8,52 @@ const AboutPage = () => {
         
         <div className="prose prose-lg dark:prose-invert max-w-none">
           <p className="lead text-xl mb-8">
-            👋 Hello! I'm Parth Sharma, a passionate and driven Final-Year Computer Science Student at Chandigarh University, 
-            on the cusp of launching my career as a Software Engineer.
+            👋 Hey there! I'm <strong>Vikas S, Son of Sathyanarayana</strong> — a passionate and curious 
+            <strong> Computer Science Engineering student</strong> at <strong>Government Engineering College, Hassan (VTU)</strong>. 
+            I’m on an exciting journey to become a skilled developer and tech innovator.
           </p>
           
           <h2 className="text-2xl font-bold mb-4">💻 My Journey</h2>
           <p>
-            With a strong foundation in C++, Data Structures & Algorithms (DSA), and Full-Stack Development, 
-            I thrive on solving complex problems and building efficient, scalable solutions. My academic journey 
-            has equipped me with hands-on experience in both frontend and backend technologies, and I'm constantly 
-            exploring new frameworks and tools to stay ahead in the ever-evolving tech landscape.
+            I’ve built a solid foundation in programming, data structures, and databases, and I love working on 
+            projects that blend creativity with technology. From developing <strong>Flask-based web apps</strong> to 
+            experimenting with <strong>AI, ML, and cybersecurity systems</strong> like IDS-IPS, I’m always eager to 
+            explore how tech can make an impact.
           </p>
           
           <h2 className="text-2xl font-bold mb-4 mt-8">🚀 What I Do</h2>
           <ul className="list-disc pl-6 space-y-2">
-            <li>Develop clean, optimized code with a focus on performance and usability.</li>
-            <li>Build full-stack web applications using modern technologies.</li>
-            <li>Solve algorithmic challenges to sharpen my problem-solving skills.</li>
-            <li>Collaborate on projects that bridge theory and real-world impact.</li>
+            <li>Develop full-stack web apps using <strong>Flask, HTML, CSS, JS</strong>, and databases like <strong>MySQL</strong>.</li>
+            <li>Work on intelligent systems integrating <strong>AI and automation</strong>.</li>
+            <li>Build and enhance security tools like <strong>Intrusion Detection and Prevention Systems (IDS/IPS)</strong>.</li>
+            <li>Take part in <strong>hackathons</strong> and collaborative projects like <em>JanSamvaad</em> and <em>Agro Product Selling Platform</em>.</li>
           </ul>
           
           <h2 className="text-2xl font-bold mb-4 mt-8">🔍 Looking Ahead</h2>
           <p>
-            I'm eager to contribute my skills to innovative tech projects, learn from industry experts, 
-            and grow as a versatile developer. Whether it's internships, open-source contributions, 
-            or networking with fellow tech enthusiasts—I'm always open to new opportunities!
+            My goal is to work in cutting-edge domains like <strong>AI, cybersecurity, and full-stack development</strong>, 
+            while contributing to open-source projects and learning from industry experts. I’m constantly upgrading my skills 
+            to stay up-to-date with the latest in the tech world.
           </p>
           
           <h2 className="text-2xl font-bold mb-4 mt-8">🌟 Let's Connect!</h2>
           <p>
-            If you're as passionate about technology as I am, let's collaborate, share ideas, or just chat about the latest in tech!
+            If you’re into tech, AI, or development like me — let’s collaborate or share some cool project ideas! 
+            I’m always excited to learn, build, and grow with fellow developers.
           </p>
           
           <div className="mt-6 flex flex-col space-y-2">
-            <p><strong>📩 Email:</strong> <a href="mailto:Ksparth12@gmail.com" className="text-dsa-purple hover:underline">Ksparth12@gmail.com</a></p>
-            <p><strong>🔗 LinkedIn:</strong> <a href="https://linkedin.com/in/ksparth128" target="_blank" rel="noopener noreferrer" className="text-dsa-purple hover:underline">ksparth128</a></p>
-            <p><strong>💾 GitHub:</strong> <a href="https://github.com/ksparth12" target="_blank" rel="noopener noreferrer" className="text-dsa-purple hover:underline">ksparth12</a></p>
+            <p><strong>📩 Email:</strong> <a href="mailto:vikaspapti033@gmail.com" className="text-dsa-purple hover:underline">vikaspapti033@gmail.com</a></p>
+            <p><strong>🔗 LinkedIn:</strong> <a href="https://www.linkedin.com/in/vikas-s-p/" target="_blank" rel="noopener noreferrer" className="text-dsa-purple hover:underline">vikas-s-p</a></p>
+            <p><strong>💾 GitHub:</strong> <a href="https://github.com/vikas1718" target="_blank" rel="noopener noreferrer" className="text-dsa-purple hover:underline">vikas1718</a></p>
           </div>
           
           <div className="bg-secondary/30 p-6 rounded-lg mt-10">
-            <h3 className="text-xl font-semibold mb-4">About DSA Hub</h3>
+            <h3 className="text-xl font-semibold mb-4">About My Projects</h3>
             <p>
-              DSA Hub is a project I developed to help fellow students and developers master data structures and algorithms. 
-              This platform offers visualizations, practice problems, and interactive tools to make learning DSA concepts more engaging and intuitive.
+              I’ve worked on impactful projects like <strong>IDS-IPS</strong> for network security analysis, 
+              <strong>JanSamvaad</strong> for citizen voice reporting, and a <strong>Smart Agro Product Selling Platform</strong> 
+              for farmers. Each project reflects my interest in creating tech that actually helps people and solves real-world problems.
             </p>
           </div>
         </div>

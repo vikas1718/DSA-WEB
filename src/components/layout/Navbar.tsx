@@ -17,7 +17,7 @@ const Navbar = () => {
   const location = useLocation();
   
   // Check if current user is admin
-  const isAdmin = user?.email === 'ksparth12@gmail.com';
+  const isAdmin = user?.email === 'vikaspapti033@gmail.com';
   
   // Function to check if a link is active
   const isActive = (path: string) => {
